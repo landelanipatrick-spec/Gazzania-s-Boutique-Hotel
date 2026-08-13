@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gazzania Boutique Hotel | Luxury Stays in Kwekwe, Zimbabwe</title>
+  <meta name="description" content="Gazzania Boutique Hotel in Kwekwe, Zimbabwe — comfortable rooms, secure gardens, fine dining and warm hospitality. Book your stay today." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" href="favicon.ico" />
+    <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            beige: { 50: "#FBF8F2", 100: "#F5EEE0", 200: "#EAE0C8", 300: "#DFCDA4" },
+            forest: { DEFAULT: "#123524", 700: "#1B4332", 800: "#0F2A1C", 900: "#0A1D13" },
+            gold: { DEFAULT: "#C6A15B", light: "#E4C989", dark: "#9A7B3D" }
+          },
+          fontFamily: { poppins: ["Poppins", "sans-serif"] },
+          boxShadow: { soft: "0 10px 30px -10px rgba(18,53,36,0.25)" }
+        }
+      }
+    };
+  </script>
+<link rel="stylesheet" href="src/css/style.css" />
+</head>
+<body class="font-poppins bg-beige-50 text-forest antialiased">
+
+  <div id="site-header"></div>
+
+  <!-- ================= HERO ================= -->
+  <section class="relative flex min-h-[92vh] items-center overflow-hidden bg-forest">
+    <img src="images/exterior1-pool.jpg" alt="Gazzania Boutique Hotel exterior and pool" class="absolute inset-0 h-full w-full object-cover opacity-40" />
+    <div class="absolute inset-0 bg-gradient-to-t from-forest-900 via-forest-900/60 to-forest-900/10"></div>
+
+    <div class="relative z-10 mx-auto max-w-4xl px-6 text-center text-beige-50">
+      <p class="fade-in-up is-visible section-eyebrow text-gold-light">Kwekwe, Zimbabwe</p>
+      <h1 class="fade-in-up is-visible mt-4 font-poppins text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">
+        Experience Comfort, Elegance &amp; Hospitality in Kwekwe
+      </h1>
+      <p class="fade-in-up is-visible mx-auto mt-6 max-w-xl text-base text-beige-100/85" style="transition-delay:150ms">
+        A boutique lodge offering secure, affordable luxury — beautiful gardens, attentive service and a warm Zimbabwean welcome.
+      </p>
+      <div class="fade-in-up is-visible mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row" style="transition-delay:250ms">
+        <a href="contact.html" class="btn-primary">Book Now</a>
+        <a href="rooms.html" class="btn-outline">View Rooms</a>
+      </div>
+      <div class="fade-in-up is-visible mt-10 flex items-center justify-center gap-2 text-sm text-gold-light" style="transition-delay:300ms">
+        <span>⭐ 4.1 / 5</span>
+        <span class="text-beige-100/60">· 78+ Google reviews</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="mx-auto max-w-7xl px-6 py-24 lg:px-10">
+    <div class="grid items-center gap-14 lg:grid-cols-2">
+      <div class="fade-in-up">
+        <p class="section-eyebrow">Welcome</p>
+        <h2 class="mt-3 font-poppins text-3xl font-bold text-forest sm:text-4xl">A boutique retreat in the heart of the Midlands</h2>
+        <p class="mt-5 text-base leading-relaxed text-forest/75">
+          Gazzania Boutique Hotel is Kwekwe's home for comfortable accommodation, secure surroundings and genuinely warm
+          customer service. Set among beautifully maintained gardens, we offer affordable luxury for business travellers,
+          families and couples alike.
+        </p>
+        <ul class="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2">
+          <li class="flex items-start gap-3"><span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-gold"></span><span class="text-sm text-forest/80">Comfortable, well-appointed rooms</span></li>
+          <li class="flex items-start gap-3"><span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-gold"></span><span class="text-sm text-forest/80">24-hour secure environment</span></li>
+          <li class="flex items-start gap-3"><span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-gold"></span><span class="text-sm text-forest/80">Excellent, attentive service</span></li>
+          <li class="flex items-start gap-3"><span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-gold"></span><span class="text-sm text-forest/80">Beautiful gardens &amp; pool deck</span></li>
+        </ul>
+        <a href="about.html" class="btn-primary mt-9">Learn More About Us</a>
+      </div>
+      <div class="fade-in-up grid grid-cols-2 gap-4" style="transition-delay:150ms">
+        <img src="images/room1.jpg" alt="Guest room" loading="lazy" class="lazy-img h-64 w-full rounded-2xl object-cover shadow-soft" />
+        <img src="images/dining-ribs1.jpg" alt="Signature grill platter" loading="lazy" class="lazy-img mt-8 h-64 w-full rounded-2xl object-cover shadow-soft" />
+        <img src="images/wedding4-stage.jpg" alt="Events and wedding hosting" loading="lazy" class="lazy-img h-48 w-full rounded-2xl object-cover shadow-soft" />
+        <img src="images/exterior1-pool.jpg" alt="Pool and gardens" loading="lazy" class="lazy-img mt-4 h-48 w-full rounded-2xl object-cover shadow-soft" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= AMENITIES ================= -->
+  <section class="bg-forest py-24 text-beige-50">
+    <div class="mx-auto max-w-7xl px-6 lg:px-10">
+      <div class="mx-auto max-w-2xl text-center fade-in-up">
+        <p class="section-eyebrow text-gold-light">Amenities</p>
+        <h2 class="mt-3 font-poppins text-3xl font-bold sm:text-4xl">Everything you need for a seamless stay</h2>
+      </div>
+      <div class="mt-14 grid grid-cols-2 gap-6 sm:grid-cols-3 lg:grid-cols-6">
+        <!-- amenity items -->
+        <div class="fade-in-up flex flex-col items-center gap-3 rounded-2xl bg-beige-50/5 p-6 text-center transition hover:bg-beige-50/10">
+          <svg class="h-7 w-7 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M8.1 8.1a12 12 0 0 1 15.8 0M4.8 4.9a17 17 0 0 1 22.4 0M12 15.5a3 3 0 0 1 4 0M15.9 11.6a7.5 7.5 0 0 0-9.8 0M12 20.5h.01"/></svg>
+          <span class="text-xs font-medium">Free WiFi</span>
+        </div>
+        <div class="fade-in-up flex flex-col items-center gap-3 rounded-2xl bg-beige-50/5 p-6 text-center transition hover:bg-beige-50/10" style="transition-delay:40ms">
+          <svg class="h-7 w-7 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M6 3v18M6 8h12v6a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V8Z"/></svg>
+          <span class="text-xs font-medium">Restaurant</span>
+        </div>
+        <div class="fade-in-up flex flex-col items-center gap-3 rounded-2xl bg-beige-50/5 p-6 text-center transition hover:bg-beige-50/10" style="transition-delay:80ms">
+          <svg class="h-7 w-7 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3 11l9-7 9 7M5 10v10h14V10"/></svg>
+          <span class="text-xs font-medium">Free Parking</span>
+        </div>
+        <div class="fade-in-up flex flex-col items-center gap-3 rounded-2xl bg-beige-50/5 p-6 text-center transition hover:bg-beige-50/10" style="transition-delay:120ms">
+          <svg class="h-7 w-7 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 2 4 5v6c0 5 3.5 9 8 11 4.5-2 8-6 8-11V5l-8-3Z"/></svg>
+          <span class="text-xs font-medium">24hr Security</span>
+        </div>
+        <div class="fade-in-up flex flex-col items-center gap-3 rounded-2xl bg-beige-50/5 p-6 text-center transition hover:bg-beige-50/10" style="transition-delay:160ms">
+          <svg class="h-7 w-7 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4h16v10H4zM8 20h8M9 14v6M15 14v6"/></svg>
+          <span class="text-xs font-medium">Room Service</span>
+        </div>
+        <div class="fade-in-up flex flex-col items-center gap-3 rounded-2xl bg-beige-50/5 p-6 text-center transition hover:bg-beige-50/10" style="transition-delay:200ms">
+          <svg class="h-7 w-7 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h10"/></svg>
+          <span class="text-xs font-medium">Laundry</span>
+        </div>
+        <div class="fade-in-up flex flex-col items-center gap-3 rounded-2xl bg-beige-50/5 p-6 text-center transition hover:bg-beige-50/10" style="transition-delay:240ms">
+          <svg class="h-7 w-7 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21c4-4 7-7.5 7-11a7 7 0 1 0-14 0c0 3.5 3 7 7 11Z"/></svg>
+          <span class="text-xs font-medium">Gardens</span>
+        </div>
+        <div class="fade-in-up flex flex-col items-center gap-3 rounded-2xl bg-beige-50/5 p-6 text-center transition hover:bg-beige-50/10" style="transition-delay:280ms">
+          <svg class="h-7 w-7 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3 20h18M6 20V9l6-5 6 5v11M10 20v-6h4v6"/></svg>
+          <span class="text-xs font-medium">Conference Room</span>
+        </div>
+        <div class="fade-in-up flex flex-col items-center gap-3 rounded-2xl bg-beige-50/5 p-6 text-center transition hover:bg-beige-50/10" style="transition-delay:320ms">
+          <svg class="h-7 w-7 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 11h14l-1.5 7h-11L5 11ZM7 11a5 5 0 0 1 10 0"/></svg>
+          <span class="text-xs font-medium">Breakfast</span>
+        </div>
+        <div class="fade-in-up flex flex-col items-center gap-3 rounded-2xl bg-beige-50/5 p-6 text-center transition hover:bg-beige-50/10" style="transition-delay:360ms">
+          <svg class="h-7 w-7 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3 16c1.5-1.5 3-1.5 4.5 0s3 1.5 4.5 0 3-1.5 4.5 0 3 1.5 4.5 0M3 20c1.5-1.5 3-1.5 4.5 0s3 1.5 4.5 0 3-1.5 4.5 0 3 1.5 4.5 0M6 12V6a2 2 0 0 1 2-2h1M14 12V8"/></svg>
+          <span class="text-xs font-medium">Swimming Pool</span>
+        </div>
+        <div class="fade-in-up flex flex-col items-center gap-3 rounded-2xl bg-beige-50/5 p-6 text-center transition hover:bg-beige-50/10" style="transition-delay:400ms">
+          <svg class="h-7 w-7 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1.5M12 19.5V21M4.5 12H3M21 12h-1.5M12 7.5A4.5 4.5 0 1 0 12 16.5 4.5 4.5 0 0 0 12 7.5Z"/></svg>
+          <span class="text-xs font-medium">Air Conditioning</span>
+        </div>
+        <div class="fade-in-up flex flex-col items-center gap-3 rounded-2xl bg-beige-50/5 p-6 text-center transition hover:bg-beige-50/10" style="transition-delay:440ms">
+          <svg class="h-7 w-7 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v10H4zM9 20h6M12 15v5"/></svg>
+          <span class="text-xs font-medium">DSTV</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ROOMS TEASER ================= -->
+  <section class="mx-auto max-w-7xl px-6 py-24 lg:px-10">
+    <div class="mx-auto max-w-2xl text-center fade-in-up">
+      <p class="section-eyebrow">Accommodation</p>
+      <h2 class="mt-3 font-poppins text-3xl font-bold text-forest sm:text-4xl">Rooms for every kind of stay</h2>
+    </div>
+    <div class="mt-14 grid gap-8 md:grid-cols-3">
+      <div class="card fade-in-up overflow-hidden">
+        <img src="images/room-standard.jpg" alt="Standard Room" loading="lazy" class="lazy-img h-52 w-full object-cover" />
+        <div class="p-6">
+          <h3 class="font-poppins text-lg font-semibold text-forest">Standard Room</h3>
+          <p class="mt-1 text-2xl font-bold text-gold-dark">$40 <span class="text-sm font-normal text-forest/60">/ night</span></p>
+          <a href="rooms.html" class="mt-4 inline-block text-sm font-semibold text-forest underline decoration-gold underline-offset-4">View details →</a>
+        </div>
+      </div>
+      <div class="card fade-in-up overflow-hidden" style="transition-delay:100ms">
+        <img src="images/room-deluxe.jpg" alt="Deluxe Room" loading="lazy" class="lazy-img h-52 w-full object-cover" />
+        <div class="p-6">
+          <h3 class="font-poppins text-lg font-semibold text-forest">Deluxe Room</h3>
+          <p class="mt-1 text-2xl font-bold text-gold-dark">$50 <span class="text-sm font-normal text-forest/60">/ night</span></p>
+          <a href="rooms.html" class="mt-4 inline-block text-sm font-semibold text-forest underline decoration-gold underline-offset-4">View details →</a>
+        </div>
+      </div>
+      <div class="card fade-in-up overflow-hidden" style="transition-delay:200ms">
+        <img src="images/room-executive.jpg" alt="Executive Room" loading="lazy" class="lazy-img h-52 w-full object-cover" />
+        <div class="p-6">
+          <h3 class="font-poppins text-lg font-semibold text-forest">Executive Room</h3>
+          <p class="mt-1 text-2xl font-bold text-gold-dark">$60 <span class="text-sm font-normal text-forest/60">/ night</span></p>
+          <a href="rooms.html" class="mt-4 inline-block text-sm font-semibold text-forest underline decoration-gold underline-offset-4">View details →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DINING & EVENTS ================= -->
+  <section class="bg-beige-100/60 py-24">
+    <div class="mx-auto max-w-7xl px-6 lg:px-10">
+      <div class="grid items-center gap-14 lg:grid-cols-2">
+        <div class="fade-in-up grid grid-cols-2 gap-4">
+          <img src="images/dining-ribs2.jpg" alt="BBQ ribs platter" loading="lazy" class="lazy-img h-56 w-full rounded-2xl object-cover shadow-soft" />
+          <img src="images/traditional1.jpg" alt="Traditional Zimbabwean platter" loading="lazy" class="lazy-img mt-8 h-56 w-full rounded-2xl object-cover shadow-soft" />
+        </div>
+        <div class="fade-in-up" style="transition-delay:150ms">
+          <p class="section-eyebrow">Dining &amp; Events</p>
+          <h2 class="mt-3 font-poppins text-3xl font-bold text-forest sm:text-4xl">Fine dining, traditional favourites, unforgettable celebrations</h2>
+          <p class="mt-5 text-base leading-relaxed text-forest/75">
+            From grilled Zambezi bream to sizzling BBQ ribs and hearty sadza platters, our restaurant blends local flavour
+            with international comfort. Our banquet halls and gardens have hosted weddings, birthdays and conferences for
+            guests across the Midlands.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="gallery.html" class="btn-primary">See Our Venues</a>
+            <a href="contact.html" class="btn-outline !border-forest !text-forest hover:!bg-forest hover:!text-beige-50">Enquire for Events</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS ================= -->
+  <section class="mx-auto max-w-7xl px-6 py-24 lg:px-10">
+    <div class="mx-auto max-w-2xl text-center fade-in-up">
+      <p class="section-eyebrow">Guest Reviews</p>
+      <h2 class="mt-3 font-poppins text-3xl font-bold text-forest sm:text-4xl">What our guests say</h2>
+    </div>
+    <div id="testimonialsGrid" class="mt-14 grid gap-6 md:grid-cols-3"></div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="bg-gold py-20 text-center">
+    <div class="mx-auto max-w-2xl px-6 fade-in-up">
+      <h2 class="font-poppins text-3xl font-bold text-forest-900 sm:text-4xl">Ready for your Gazzania experience?</h2>
+      <p class="mt-4 text-forest-900/80">Call 077 985 6907 or send us a message — our team is ready to help plan your stay.</p>
+      <a href="contact.html" class="btn-primary mt-8 !bg-forest-900">Book Your Room</a>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+
+  <script src="src/js/main.js"></script>
+  <script src="src/js/contact.js"></script>
+</body>
+</html>

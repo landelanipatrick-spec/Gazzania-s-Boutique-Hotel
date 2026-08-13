@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery | Gazzania Boutique Hotel</title>
+  <meta name="description" content="Browse photos of Gazzania Boutique Hotel — rooms, restaurant, exterior, gardens, weddings and conference events in Kwekwe, Zimbabwe." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" href="favicon.ico" />
+    <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            beige: { 50: "#FBF8F2", 100: "#F5EEE0", 200: "#EAE0C8", 300: "#DFCDA4" },
+            forest: { DEFAULT: "#123524", 700: "#1B4332", 800: "#0F2A1C", 900: "#0A1D13" },
+            gold: { DEFAULT: "#C6A15B", light: "#E4C989", dark: "#9A7B3D" }
+          },
+          fontFamily: { poppins: ["Poppins", "sans-serif"] },
+          boxShadow: { soft: "0 10px 30px -10px rgba(18,53,36,0.25)" }
+        }
+      }
+    };
+  </script>
+<link rel="stylesheet" href="src/css/style.css" />
+</head>
+<body class="font-poppins bg-beige-50 text-forest antialiased">
+
+  <div id="site-header"></div>
+
+  <section class="relative flex h-[40vh] items-center overflow-hidden bg-forest">
+    <img src="images/wedding6-white-gold.jpg" alt="Wedding hall at Gazzania Boutique Hotel" class="absolute inset-0 h-full w-full object-cover opacity-30" />
+    <div class="absolute inset-0 bg-gradient-to-t from-forest-900 to-forest-900/30"></div>
+    <div class="relative z-10 mx-auto max-w-3xl px-6 text-center text-beige-50">
+      <p class="section-eyebrow text-gold-light">Gallery</p>
+      <h1 class="mt-3 font-poppins text-4xl font-bold sm:text-5xl">A Look Inside Gazzania</h1>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-7xl px-6 py-16 lg:px-10">
+    <div id="galleryFilters" class="mb-10 flex flex-wrap justify-center gap-3"></div>
+    <div id="galleryGrid" class="columns-1 gap-4 sm:columns-2 lg:columns-3">
+      <p class="text-center text-forest/50">Loading gallery…</p>
+    </div>
+  </section>
+
+  <!-- ================= LIGHTBOX ================= -->
+  <div id="lightbox" class="fixed inset-0 z-[100] hidden items-center justify-center bg-forest-900/95 px-4">
+    <button id="lightboxClose" aria-label="Close" class="absolute right-6 top-6 rounded-full bg-beige-50/10 p-2 text-beige-50 hover:bg-beige-50/20">
+      <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <button id="lightboxPrev" aria-label="Previous image" class="absolute left-2 top-1/2 -translate-y-1/2 rounded-full bg-beige-50/10 p-3 text-beige-50 hover:bg-beige-50/20 sm:left-6">
+      <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+    </button>
+    <figure class="max-h-[85vh] max-w-3xl">
+      <img id="lightboxImg" src="" alt="" class="max-h-[75vh] w-full rounded-xl object-contain" />
+      <figcaption id="lightboxCaption" class="mt-4 text-center text-sm text-beige-100/80"></figcaption>
+    </figure>
+    <button id="lightboxNext" aria-label="Next image" class="absolute right-2 top-1/2 -translate-y-1/2 rounded-full bg-beige-50/10 p-3 text-beige-50 hover:bg-beige-50/20 sm:right-6">
+      <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+    </button>
+  </div>
+
+  <div id="site-footer"></div>
+
+  <script src="src/js/main.js"></script>
+  <script src="src/js/gallery.js"></script>
+</body>
+</html>

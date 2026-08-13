@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact & Book | Gazzania Boutique Hotel</title>
+  <meta name="description" content="Contact Gazzania Boutique Hotel in Kwekwe, Zimbabwe. Call 077 985 6907, message us on WhatsApp, or send an enquiry through our contact form." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" href="favicon.ico" />
+    <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            beige: { 50: "#FBF8F2", 100: "#F5EEE0", 200: "#EAE0C8", 300: "#DFCDA4" },
+            forest: { DEFAULT: "#123524", 700: "#1B4332", 800: "#0F2A1C", 900: "#0A1D13" },
+            gold: { DEFAULT: "#C6A15B", light: "#E4C989", dark: "#9A7B3D" }
+          },
+          fontFamily: { poppins: ["Poppins", "sans-serif"] },
+          boxShadow: { soft: "0 10px 30px -10px rgba(18,53,36,0.25)" }
+        }
+      }
+    };
+  </script>
+<link rel="stylesheet" href="src/css/style.css" />
+</head>
+<body class="font-poppins bg-beige-50 text-forest antialiased">
+
+  <div id="site-header"></div>
+
+  <section class="relative flex h-[38vh] items-center overflow-hidden bg-forest">
+    <div class="absolute inset-0 bg-gradient-to-t from-forest-900 to-forest-700"></div>
+    <div class="relative z-10 mx-auto max-w-3xl px-6 text-center text-beige-50">
+      <p class="section-eyebrow text-gold-light">Get in touch</p>
+      <h1 class="mt-3 font-poppins text-4xl font-bold sm:text-5xl">Contact &amp; Book</h1>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-7xl px-6 py-20 lg:px-10">
+    <div class="grid gap-14 lg:grid-cols-2">
+
+      <!-- ================= CONTACT INFO + MAP ================= -->
+      <div class="fade-in-up">
+        <h2 class="font-poppins text-2xl font-bold text-forest">Visit or reach us</h2>
+        <ul class="mt-6 space-y-5 text-sm text-forest/80">
+          <li class="flex items-start gap-3">
+            <svg class="mt-0.5 h-5 w-5 shrink-0 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21c4-4 7-7.5 7-11a7 7 0 1 0-14 0c0 3.5 3 7 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            <span>Gazzania Boutique Hotel, Kwekwe, Zimbabwe</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <svg class="mt-0.5 h-5 w-5 shrink-0 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 0 1 2-2h2l2 5-2 1a11 11 0 0 0 5 5l1-2 5 2v2a2 2 0 0 1-2 2A16 16 0 0 1 3 5Z"/></svg>
+            <a href="tel:0779856907" class="hover:text-gold-dark">077 985 6907</a>
+          </li>
+          <li class="flex items-start gap-3">
+            <svg class="mt-0.5 h-5 w-5 shrink-0 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3 6h18v12H3zM3 6l9 7 9-7"/></svg>
+            <a href="mailto:info@gazzaniahotel.co.zw" class="hover:text-gold-dark">info@gazzaniahotel.co.zw</a>
+          </li>
+        </ul>
+
+        <a href="https://wa.me/263779856907" target="_blank" rel="noopener" class="btn-primary mt-8 !bg-[#25D366] hover:!bg-forest">
+          <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg>
+          Chat on WhatsApp
+        </a>
+
+        <!-- Live Google Maps embed for Gazzania Boutique Hotel, Kwekwe -->
+        <div class="mt-10 overflow-hidden rounded-2xl shadow-soft">
+          <iframe
+            src="https://www.google.com/maps?q=570+Chicago,+Kwekwe,+Zimbabwe&output=embed"
+            width="100%"
+            height="288"
+            style="border:0;"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Gazzania Boutique Hotel location map"
+            class="h-72 w-full"
+          ></iframe>
+        </div>
+        <p class="mt-3 text-center text-xs text-forest/60">
+          570 Chicago, Kwekwe, Zimbabwe ·
+          <a href="https://www.google.com/maps/search/?api=1&query=570+Chicago,+Kwekwe,+Zimbabwe" target="_blank" rel="noopener" class="font-semibold text-forest underline decoration-gold">Get Directions</a>
+        </p>
+      </div>
+
+      <!-- ================= CONTACT FORM ================= -->
+      <div class="fade-in-up card p-8" style="transition-delay:150ms">
+        <h2 class="font-poppins text-2xl font-bold text-forest">Send us a message</h2>
+        <form id="contactForm" class="mt-6 space-y-5" novalidate>
+          <div>
+            <label for="name" class="mb-1.5 block text-sm font-medium text-forest">Name</label>
+            <input id="name" name="name" type="text" required class="w-full rounded-xl border border-forest/15 bg-white px-4 py-3 text-sm focus:border-gold focus:outline-none" />
+          </div>
+          <div>
+            <label for="email" class="mb-1.5 block text-sm font-medium text-forest">Email</label>
+            <input id="email" name="email" type="email" required class="w-full rounded-xl border border-forest/15 bg-white px-4 py-3 text-sm focus:border-gold focus:outline-none" />
+          </div>
+          <div>
+            <label for="phone" class="mb-1.5 block text-sm font-medium text-forest">Phone</label>
+            <input id="phone" name="phone" type="tel" class="w-full rounded-xl border border-forest/15 bg-white px-4 py-3 text-sm focus:border-gold focus:outline-none" />
+          </div>
+          <div>
+            <label for="message" class="mb-1.5 block text-sm font-medium text-forest">Message</label>
+            <textarea id="message" name="message" rows="5" required class="w-full rounded-xl border border-forest/15 bg-white px-4 py-3 text-sm focus:border-gold focus:outline-none"></textarea>
+          </div>
+          <button type="submit" class="btn-primary w-full">Send Message</button>
+          <p id="formStatus" class="mt-2 text-sm" role="status"></p>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= PAYMENT INFORMATION ================= -->
+  <section class="bg-forest py-20 text-beige-50">
+    <div class="mx-auto max-w-3xl px-6 lg:px-10">
+      <div class="text-center fade-in-up">
+        <p class="section-eyebrow text-gold-light">Bank Transfer / EFT</p>
+        <h2 class="mt-3 font-poppins text-3xl font-bold sm:text-4xl">Payment Details</h2>
+        <p class="mt-4 text-sm text-beige-100/75">
+          You can settle your bill, deposit or booking directly by bank transfer using the FBC Bank account details
+          below. Please use your name and booking reference as the payment reference, and send proof of payment to
+          <a href="https://wa.me/263779856907" target="_blank" rel="noopener" class="font-semibold text-gold underline">WhatsApp</a>
+          or <a href="mailto:info@gazzaniahotel.co.zw" class="font-semibold text-gold underline">email</a> so we can confirm it.
+        </p>
+      </div>
+
+      <div class="mt-10 grid gap-6 sm:grid-cols-2">
+        <div class="rounded-2xl bg-beige-50/5 p-6 ring-1 ring-beige-50/10">
+          <p class="text-xs font-semibold uppercase tracking-widest text-gold-light">USD Account</p>
+          <dl class="mt-3 space-y-2 text-sm">
+            <div class="flex justify-between gap-4"><dt class="text-beige-100/60">Bank</dt><dd class="text-right font-medium">FBC Bank</dd></div>
+            <div class="flex justify-between gap-4"><dt class="text-beige-100/60">Account Name</dt><dd class="text-right font-medium">Taruna Investments t/a Gazzania Boutique Hotel</dd></div>
+            <div class="flex justify-between gap-4"><dt class="text-beige-100/60">Account Number</dt><dd class="text-right font-medium text-gold-light">[Add USD account number]</dd></div>
+            <div class="flex justify-between gap-4"><dt class="text-beige-100/60">Branch</dt><dd class="text-right font-medium">[Add branch]</dd></div>
+            <div class="flex justify-between gap-4"><dt class="text-beige-100/60">Currency</dt><dd class="text-right font-medium">USD</dd></div>
+          </dl>
+        </div>
+
+        <div class="rounded-2xl bg-beige-50/5 p-6 ring-1 ring-beige-50/10">
+          <p class="text-xs font-semibold uppercase tracking-widest text-gold-light">ZiG Account</p>
+          <dl class="mt-3 space-y-2 text-sm">
+            <div class="flex justify-between gap-4"><dt class="text-beige-100/60">Bank</dt><dd class="text-right font-medium">FBC Bank</dd></div>
+            <div class="flex justify-between gap-4"><dt class="text-beige-100/60">Account Name</dt><dd class="text-right font-medium">Taruna Investments t/a Gazzania Boutique Hotel</dd></div>
+            <div class="flex justify-between gap-4"><dt class="text-beige-100/60">Account Number</dt><dd class="text-right font-medium text-gold-light">[Add ZiG account number]</dd></div>
+            <div class="flex justify-between gap-4"><dt class="text-beige-100/60">Branch</dt><dd class="text-right font-medium">[Add branch]</dd></div>
+            <div class="flex justify-between gap-4"><dt class="text-beige-100/60">Currency</dt><dd class="text-right font-medium">ZiG</dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <p class="mt-8 text-center text-xs text-beige-100/50">
+        We currently accept USD and ZiG bank transfers only. Card and mobile money payments are not yet available online.
+      </p>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+
+  <script src="src/js/main.js"></script>
+  <script src="src/js/contact.js"></script>
+</body>
+</html>

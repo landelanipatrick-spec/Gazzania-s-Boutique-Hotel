@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu & Prices | Gazzania Boutique Hotel</title>
+  <meta name="description" content="Full menu and price list for Gazzania Boutique Hotel's Melrose Bar & Lounge in Kwekwe, Zimbabwe — grilled chicken, burgers, platters, seafood, traditional dishes and more. Order via WhatsApp." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" href="favicon.ico" />
+    <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            beige: { 50: "#FBF8F2", 100: "#F5EEE0", 200: "#EAE0C8", 300: "#DFCDA4" },
+            forest: { DEFAULT: "#123524", 700: "#1B4332", 800: "#0F2A1C", 900: "#0A1D13" },
+            gold: { DEFAULT: "#C6A15B", light: "#E4C989", dark: "#9A7B3D" }
+          },
+          fontFamily: { poppins: ["Poppins", "sans-serif"] },
+          boxShadow: { soft: "0 10px 30px -10px rgba(18,53,36,0.25)" }
+        }
+      }
+    };
+  </script>
+<link rel="stylesheet" href="src/css/style.css" />
+</head>
+<body class="font-poppins bg-beige-50 text-forest antialiased">
+
+  <div id="site-header"></div>
+
+  <section class="relative flex h-[42vh] items-center overflow-hidden bg-forest">
+    <img src="images/food-chicken-wings-fries.jpg" alt="Food at Gazzania Boutique Hotel" class="absolute inset-0 h-full w-full object-cover opacity-30" />
+    <div class="absolute inset-0 bg-gradient-to-t from-forest-900 to-forest-900/30"></div>
+    <div class="relative z-10 mx-auto max-w-3xl px-6 text-center text-beige-50">
+      <p class="section-eyebrow text-gold-light">Melrose Bar & Lounge</p>
+      <h1 class="mt-3 font-poppins text-4xl font-bold sm:text-5xl">Menu & Prices</h1>
+      <p class="mt-4 text-beige-100/85">Every dish, every price — tap any category to order straight through WhatsApp.</p>
+      <a href="https://wa.me/263779856907?text=Hi%20Gazzania%2C%20I%27d%20like%20to%20place%20an%20order." target="_blank" rel="noopener" class="btn-primary mt-8 inline-flex">
+        <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg>
+        Order via WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-5xl px-6 py-20 lg:px-10">
+    <div id="priceListWrap" class="grid gap-8 sm:grid-cols-2">
+      <p class="col-span-full text-center text-forest/50">Loading menu…</p>
+    </div>
+
+    <p class="mt-12 text-center text-xs text-forest/50">
+      Prices are in USD and may change without notice. For allergies or dietary requirements, please let our team know when ordering.
+    </p>
+  </section>
+
+  <!-- ================= COCKTAILS & MOCKTAILS ================= -->
+  <section class="bg-forest py-24">
+    <div class="mx-auto max-w-4xl px-6 lg:px-10">
+      <div class="mx-auto max-w-2xl text-center fade-in-up">
+        <p class="section-eyebrow text-gold-light">Bar & Cocktail Lounge</p>
+        <h2 class="mt-3 font-poppins text-3xl font-bold text-beige-50 sm:text-4xl">Cocktails & Mocktails</h2>
+        <p class="mt-4 text-sm text-beige-100/70">Hand-mixed at our bar — tap any drink to order it straight to WhatsApp.</p>
+      </div>
+      <div id="cocktailsMocktailsWrap" class="mt-14 grid gap-10 sm:grid-cols-2">
+        <p class="col-span-full text-center text-beige-100/60">Loading drinks menu…</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONFERENCE PACKAGES ================= -->
+  <section class="bg-beige-100/60 py-24">
+    <div class="mx-auto max-w-7xl px-6 lg:px-10">
+      <div class="mx-auto max-w-2xl text-center fade-in-up">
+        <p class="section-eyebrow">Azaria Conference Centre</p>
+        <h2 class="mt-3 font-poppins text-3xl font-bold text-forest sm:text-4xl">Conference Packages</h2>
+        <p class="mt-4 text-sm text-forest/70">Full-day meeting packages with catering included — choose the tier that fits your event.</p>
+      </div>
+      <div id="conferencePackagesWrap" class="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        <p class="col-span-full text-center text-forest/50">Loading packages…</p>
+      </div>
+      <p class="mt-8 text-center text-xs text-forest/50">
+        Azaria Conference Centre, 570 Chicago, Kwekwe, Zimbabwe · <a href="tel:+263773035132" class="underline decoration-gold">+263 77 303 5132</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="bg-gold py-20 text-center">
+    <div class="mx-auto max-w-2xl px-6 fade-in-up">
+      <h2 class="font-poppins text-3xl font-bold text-forest-900 sm:text-4xl">Ready to order?</h2>
+      <p class="mt-4 text-forest-900/80">Message us on WhatsApp with your dish and table or room number, and we'll get it started.</p>
+      <a href="https://wa.me/263779856907?text=Hi%20Gazzania%2C%20I%27d%20like%20to%20place%20an%20order." target="_blank" rel="noopener" class="btn-primary mt-8 !bg-forest-900 inline-flex">
+        <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg>
+        Chat on WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+
+  <script src="src/js/main.js"></script>
+  <script src="src/js/menu.js"></script>
+</body>
+</html>

@@ -1,0 +1,163 @@
+/* ==========================================================================
+   Gazzania Boutique Hotel — Global Styles (build-free / CDN Tailwind version)
+   Utility classes (bg-forest, rounded-full, etc.) are compiled at runtime by
+   the Tailwind Play CDN script loaded in each HTML <head>. The rules below
+   are plain CSS for the handful of reusable components and effects that
+   need custom behaviour Tailwind's CDN mode can't @apply on its own.
+   ========================================================================== */
+
+:root {
+  --gz-beige: #FBF8F2;
+  --gz-forest: #123524;
+  --gz-gold: #C6A15B;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--gz-beige);
+  color: var(--gz-forest);
+}
+
+/* Dark mode overrides */
+html.dark body {
+  background-color: #0A1D13;
+  color: #F5EEE0;
+}
+
+/* ---------- Reusable components ---------- */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  background-color: var(--gz-forest);
+  padding: 0.75rem 1.75rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: #FBF8F2;
+  box-shadow: 0 10px 30px -10px rgba(18, 53, 36, 0.25);
+  transition: all 0.3s ease;
+}
+.btn-primary:hover {
+  background-color: var(--gz-gold);
+  color: #0F2A1C;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  border: 2px solid #FBF8F2;
+  padding: 0.75rem 1.75rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: #FBF8F2;
+  transition: all 0.3s ease;
+}
+.btn-outline:hover {
+  background-color: #FBF8F2;
+  color: var(--gz-forest);
+  transform: translateY(-2px);
+}
+
+.section-eyebrow {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  color: #9A7B3D;
+}
+
+.nav-link {
+  position: relative;
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  transition: color 0.2s ease;
+}
+.nav-link:hover {
+  color: var(--gz-gold);
+}
+
+.card {
+  border-radius: 1rem;
+  background-color: rgba(255, 255, 255, 0.8);
+  box-shadow: 0 10px 30px -10px rgba(18, 53, 36, 0.25);
+  border: 1px solid rgba(18, 53, 36, 0.05);
+  backdrop-filter: blur(4px);
+  transition: transform 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.fade-in-up.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---------- Sticky nav shadow on scroll ---------- */
+.site-header.scrolled {
+  box-shadow: 0 8px 24px -12px rgba(18, 53, 36, 0.35);
+}
+
+/* ---------- Back to top button ---------- */
+#backToTop {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(12px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+#backToTop.show {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+/* ---------- Gallery lightbox ---------- */
+#lightbox {
+  transition: opacity 0.25s ease;
+}
+
+/* ---------- Lazy image fade ---------- */
+img.lazy-img {
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+img.lazy-img.loaded {
+  opacity: 1;
+}
+
+/* ---------- Mobile menu ---------- */
+#mobileMenu {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease;
+}
+#mobileMenu.open {
+  max-height: 480px;
+}
+
+/* Accessibility: visible focus rings everywhere */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--gz-gold);
+  outline-offset: 2px;
+}
